@@ -1,0 +1,22 @@
+DEMO PAGLIANI SERVICE - pubblicazione su Firebase Hosting
+==========================================================
+Indirizzo della demo:  https://paglianiservice-demo.web.app
+Scadenza:              09/01/2027 (fine giornata)
+Funziona solo da quell'indirizzo: salvata sul PC o copiata altrove non parte.
+
+PRIMA VOLTA (una sola volta)
+1. Console Firebase > progetto depotrack-d1d28 > Hosting > "Aggiungi un altro sito"
+   nome sito: paglianiservice-demo
+   (se è già preso scegline un altro, es. paglianiservice-magazzino-demo, e dimmelo:
+    va cambiato anche nella demo, altrimenti si blocca)
+2. Installa Node.js (https://nodejs.org, versione LTS)
+3. Apri il terminale e scrivi:
+      npm install -g firebase-tools
+      firebase login            (si apre il browser: entra col tuo account Google)
+
+PUBBLICARE / AGGIORNARE
+   apri il terminale dentro questa cartella (firebase-demo) e scrivi:
+      firebase deploy --only hosting:demo
+
+SPEGNERE LA DEMO (quando vuoi, anche prima della scadenza)
+      firebase hosting:disable --site paglianiservice-demo
